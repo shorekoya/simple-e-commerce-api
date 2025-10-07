@@ -1,0 +1,49 @@
+# Node modules
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build output
+dist/
+build/
+
+# Environment variables
+.env
+.env.local
+.env.development
+.env.production
+
+# Logs
+logs/
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Docker
+docker-compose.override.yml
+*.pid
+*.seed
+*.pid.lock
+
+# TypeScript cache
+*.tsbuildinfo
+
+# IDE / editor files
+.vscode/
+.idea/
+
+# Config secrets
+config/local.json
+config/custom-environment-variables.json
+
+# Coverage / test
+coverage/
+jest-cache/
+jest-temp/
+
+# Temporary files
+tmp/
+temp/
